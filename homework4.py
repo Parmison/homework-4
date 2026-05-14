@@ -13,6 +13,8 @@ label_encoder = preprocessing.LabelEncoder()
 
 DF["buying"] = label_encoder.fit_transform(DF["buying"])
 DF["maint"] = label_encoder.fit_transform(DF["maint"])
+DF["doors"] = label_encoder.fit_transform(DF["doors"])
+DF["persons"] = label_encoder.fit_transform(DF["persons"])
 DF["lug_boot"] = label_encoder.fit_transform(DF["lug_boot"])
 DF["safety"] = label_encoder.fit_transform(DF["safety"])
 
